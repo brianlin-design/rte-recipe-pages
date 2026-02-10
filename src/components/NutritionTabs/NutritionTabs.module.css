@@ -1,0 +1,97 @@
+.section {
+  padding: 40px 104px 0;
+}
+
+.container {
+  max-width: 1232px;
+  margin: 0 auto;
+}
+
+.tabBar {
+  display: inline-flex;
+  background-color: #f0f0f0;
+  border-radius: var(--radius-button);
+  padding: 4px;
+  gap: 0;
+}
+
+.tab {
+  padding: 5px 17px;
+  border-radius: var(--radius-tag);
+  font-family: var(--font-body);
+  font-size: var(--body-md-size);
+  line-height: var(--body-md-lh);
+  font-weight: 600;
+  color: var(--color-neutral-fg-darker);
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.tab:hover {
+  color: var(--color-neutral-fg-default);
+}
+
+.tabActive {
+  background-color: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-fg);
+}
+
+.tabContent {
+  margin-top: 32px;
+  background: var(--color-elevation-card);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-card);
+  padding: 25px;
+}
+
+.listContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.listTitle {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: var(--headline-md-size);
+  line-height: var(--headline-md-lh);
+  color: var(--color-neutral-fg-default);
+  margin: 0;
+}
+
+.list {
+  list-style: disc;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.orderedList {
+  list-style: decimal;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.listItem {
+  font-family: var(--font-body);
+  font-size: var(--body-md-size);
+  line-height: var(--body-md-lh);
+  color: var(--color-neutral-fg-darker);
+}
+
+@media (max-width: 1023px) {
+  .section {
+    padding: 40px 32px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: 24px 16px 0;
+  }
+}

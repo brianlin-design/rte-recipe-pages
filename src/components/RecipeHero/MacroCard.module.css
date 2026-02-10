@@ -1,0 +1,30 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 93px;
+  height: 92px;
+  background-color: var(--color-elevation-base);
+  border-radius: var(--radius-button);
+  padding: 8px 0;
+}
+
+.icon {
+  color: var(--color-neutral-fg-default);
+  margin-bottom: 4px;
+}
+
+.value {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--body-xl-size);
+  line-height: var(--body-xl-lh);
+  color: var(--color-neutral-fg-default);
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: var(--body-xs-size);
+  line-height: var(--body-xs-lh);
+  color: var(--color-neutral-fg-dark);
+}

@@ -1,0 +1,27 @@
+.wrapper {
+  width: 620px;
+  flex-shrink: 0;
+}
+
+.placeholder {
+  width: 100%;
+  aspect-ratio: 620 / 444;
+  background-color: #e0e0e0;
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+@media (max-width: 1023px) {
+  .wrapper {
+    width: 50%;
+  }
+}
+
+@media (max-width: 767px) {
+  .wrapper {
+    width: 100%;
+  }
+}

@@ -1,0 +1,31 @@
+.hero {
+  padding: 24px 104px 0;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  max-width: 1232px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1023px) {
+  .hero {
+    padding: 24px 32px 0;
+  }
+
+  .container {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    padding: 16px 16px 0;
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 24px;
+  }
+}

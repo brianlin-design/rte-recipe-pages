@@ -1,0 +1,26 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star {
+  color: var(--color-interactive-fg);
+  flex-shrink: 0;
+}
+
+.rating {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--body-md-size);
+  line-height: var(--body-md-lh);
+  color: var(--color-neutral-fg-default);
+}
+
+.count {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--body-sm-size);
+  line-height: var(--body-sm-lh);
+  color: var(--color-neutral-fg-dark);
+}
